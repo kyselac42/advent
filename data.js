@@ -32,22 +32,27 @@ const customDays = {
   7: {
     image: "img/7.jpg",
     title: "Sedmý den",
-    text: "text"
+    text: "Tohle léto jsme jeli taky na dovolenou s Dvorákama. Nebylo to úplně poprvé co jste se potkali? Vyšlápli jsme si na Praděd, podívali se na Dlouhý stráně a zahráli si laser game v Šumperku. Byl jsem rád, že jsi jela se mnou, líbilo se mi, jak se s nimi hned bavíš a bylo to moc fajn.            P.S.: Držím palce na pohovor!."
   },
   8: {
     image: "img/8.jpg",
     title: "Osmý den",
-    text: "text"
+    text: "Začali jsme venčit v Doksech a přemýšlet o pejskovi. Vzali jsme na procházku Arthura a tím to začalo. Už nad ním jsme přemýšleli, ale husky do bytu? Potom nám dali Tonyho, nad kterým už jsme vážně přemýšleli, byl boží. Vzali jsme ho asi dvakrát i na výlet a koupili mu pelíšek, ale pořád tam bylo něco, proč jsme si tím nebyli úplně jistý. Hlavně asi to, že se nemusel se psama a člověk ho tak tak udržel když na ně startoval, nebo chtěl lovit. Doufám, že se mají teď někde jinde oba dobře."
   },
   9: {
     image: "img/9.jpg",
     title: "Devátý den",
-    text: "text"
+    text: "Tohle byl můj první den u mých nových páníčků. To jsem se jich ještě docela bála a snažila jsem se neusnout, aby mě zase nikam dlouho nevezli. Všude na podlaze ležely nějaký směšný bílý koberečky a ležela jsem na pelíšku, kam bych se vešla tak pětkrát. Rychle jsem si na ně zvykla, protože mi dávali dobrůtky do mističky. Na oplátku, že se o mě starali, jsem jim ty koberečky nepočůrala. Nejdivnější na tom bylo, že mluvili nějakou jinou řečí, který jsem skoro nerozuměla. Dokonce mi říkali jinak než jsem se doteď jmenovala. Od tý doby jsme toho spoustu zažili a taky jeli na nějaký dovolený. Je s nima celkem sranda, hlavně když je můžu kousat a štěkat na ně. Teď tu vedle páníčka ležím na gauči, on mě drbe za uchem a já si říkám, že se mám báječně!" 
   },
   10: {
     image: "img/10.jpg",
     title: "Desátý den",
-    text: "text"
+    text: "Ještě nikdy jsem nebyl takhle dlouho v zahraničí. Ještě nikdy jsem nebyl takhle dlouho bez tebe. Pokud to teda počítám od toho, odkdy jsme spolu. Byl to skvělej pocit se vrátit za tebou i jen na pár dní. Jela jsi za mnou přes půl republiky. Udělali jsme si z toho výlet do Ostravy a bylo to moc fajn... teda až na to píchlý kolo. Pak jsme si to ale vynahradili top snídaní a cestou se ještě stavili na Bouzově. Vůbec se mi nechtělo zpátky, ale věděl jsem, že už jsem v půlce a že to celkem rychle utíká. A taky jsem se mohl těšit až ty přiletíš za mnou do Girony."
+  },
+  11: {
+    image: "img/11.jpg",
+    title: "Jedenáctý den",
+    text: "A tady už jsi přiletěla za mnou! Udělali jsme si výlet do Barcelony, na Montserrat, ale taky k moři a procházky po Gironě. Konečně zase po chvíli spolu."
   },
 };
 
