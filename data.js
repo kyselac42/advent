@@ -52,7 +52,7 @@ const customDays = {
   11: {
     image: "img/11.jpg",
     title: "Jedenáctý den",
-    text: "A tady už jsi přiletěla za mnou! Udělali jsme si výlet do Barcelony, na Montserrat, ale taky k moři a procházky po Gironě. Konečně zase po chvíli spolu."
+    text: "A tady už jsi přiletěla za mnou! Tentokrát jsem na letišti čekal já na tebe. A byl to hezkej pocit. Vždycky jsem lehce nervózní a těším se až tě obejmu. Udělali jsme si výlet do Barcelony, na Montserrat, ale taky k moři a procházky po Gironě. Konečně zase po chvíli spolu."
   },
 };
 
