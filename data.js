@@ -54,7 +54,33 @@ const customDays = {
     title: "Jedenáctý den",
     text: "A tady už jsi přiletěla za mnou! Tentokrát jsem na letišti čekal já na tebe. A byl to hezkej pocit. Vždycky jsem lehce nervózní a těším se až tě obejmu. Udělali jsme si výlet do Barcelony, na Montserrat, ale taky k moři a procházky po Gironě. Konečně zase po chvíli spolu."
   },
+  12: {
+    image: "img/12.jpg",
+    title: "Dvanáctý den",
+    text: "Další výlet do hor. Tentokrát do Slovinska a už ve třech. Půjčili jsme si auto našich a že v tom zkusíme spát. I s Lesie. No a ono to bylo překvapivě pohodlný. Počasí jsme měli zase proměnlivý jako v Rakousku a začalo to pěkným slejvákem večer na pizze. Jeden den nám dokonce pršelo celej, tak jsme si vzali i ubytko. Jinak bylo ale hezky, dokonce na koupačku asi tak v pětistupňový vodě. Highlight byl hike na chatu v sedle, kam jsme ani nevěděli, jestli dojdeme. Pod vrcholem byla celkem přísná cesta s řetězema a schůdkama, ale Lesie jsme podceňovali zbytečně a zapomněli, že v minulým životě byla horská koza. Mám tyhle výlety rád a zbožňuju, že se mnou jedeš i když spíme v autě nebo ve stanu. Když teda není v tom autě total kosa, ale o tom až příště."
+  },
+  13: {
+    image: "img/13.jpg",
+    title: "Třetí adventní neděle",
+    text: "Kde je dnešní čokoládička??"
+  },
+  14: {
+    image: "img/14.jpg",
+    title: "Čtrnáctý den",
+    text: "Kde je dnešní čokoládička??"
+  },
+  15: {
+    image: "img/15.jpg",
+    title: "Patnáctý den",
+    text: "Kde je dnešní čokoládička??"
+  },
+  16: {
+    image: "img/16.jpg",
+    title: "Šestnáctý den",
+    text: "Kde je dnešní čokoládička??"
+  },
 };
+
 
 const calendarData = Array.from({ length: 24 }, (_, i) => {
   const day = i + 1;
