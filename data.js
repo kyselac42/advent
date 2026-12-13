@@ -62,7 +62,7 @@ const customDays = {
   13: {
     image: "img/13.jpg",
     title: "Třetí adventní neděle",
-    text: "Kde je dnešní čokoládička??"
+    text: "Tohle byl zážitek!! Sice jsem o tom možná někdy mluvil, ale nikdy jsem si nebyl jistý, že bych do toho fakt šel. To samý bungee jump. Takže to byl celkem odvážnej dárek. Ale skvělej!! Ten pocit koukat pod sebe do tří kilometrů prázdnoty a pak skočit…"
   },
   14: {
     image: "img/14.jpg",
