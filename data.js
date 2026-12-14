@@ -67,12 +67,12 @@ const customDays = {
   14: {
     image: "img/14.jpg",
     title: "Čtrnáctý den",
-    text: "Kde je dnešní čokoládička??"
+    text: "Tohle byl skvělej silvestr! A nemyslím jen ten večer, ale oba dny. Na samotě s kamarády, zasypaní sněhem. Deskovky, sauna, vířivka a chlazení ve sněhu. Prošvihnutej odpočt a ospalý ráno. A co budeme dělat letos?"
   },
   15: {
     image: "img/15.jpg",
     title: "Patnáctý den",
-    text: "Kde je dnešní čokoládička??"
+    text: "A tady je vzpomínka na naší další cestu. Tentokrát hodně daleko.. Bylo to poprvé, co jsem byl mimo Evropu a co jsem letěl letadlem přes noc. "
   },
   16: {
     image: "img/16.jpg",
