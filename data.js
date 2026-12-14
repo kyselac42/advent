@@ -67,12 +67,12 @@ const customDays = {
   14: {
     image: "img/14.jpg",
     title: "Čtrnáctý den",
-    text: "Tohle byl skvělej silvestr! A nemyslím jen ten večer, ale oba dny. Na samotě s kamarády, zasypaní sněhem. Deskovky, sauna, vířivka a chlazení ve sněhu. Prošvihnutej odpočt a ospalý ráno. A co budeme dělat letos?"
+    text: "Tohle byl skvělej silvestr! A nemyslím jen ten večer, ale oba dny. Na samotě s kamarády, zasypaní sněhem. Deskovky, sauna, vířivka a chlazení ve sněhu. Prošvihnutej odpočet a ospalý ráno. A co budeme dělat letos?"
   },
   15: {
     image: "img/15.jpg",
     title: "Patnáctý den",
-    text: "A tady je vzpomínka na naší další cestu. Tentokrát hodně daleko.. Bylo to poprvé, co jsem byl mimo Evropu a co jsem letěl letadlem přes noc. "
+    text: "A tady je vzpomínka na naši další cestu. Tentokrát hodně daleko.. Bylo to poprvé, co jsem byl mimo Evropu a co jsem letěl letadlem přes noc. Vždycky si vybavím ten moment, kdy nás vyhodil Grab ve špinavý uličce uprostřed old town a my jsme si řekli OH SHIT. Jako teleport do jinýho světa. Dali jsme si první Pho a od tý doby už jsme neměli k jídlu nic špatnýho. Dokonce sis oblíbila Bum Bo Nam Bo. Začali jsme v Ninh Binhu na skútrech, spali jsme na výletní lodi, jeli jsme do hor na Ha Giang loop a ztráceli jsme se v uličkách Hanoje. Taky jsme spolu poprvé zkusili surf. Mám na to fakt pěkný vzpomínky a s tebou to bylo boží!"
   },
   16: {
     image: "img/16.jpg",
