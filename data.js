@@ -77,7 +77,7 @@ const customDays = {
   16: {
     image: "img/16.jpg",
     title: "Šestnáctý den",
-    text: "Kde je dnešní čokoládička??"
+    text: "Tak ještě zpět k tomu Vietnamu. Highlight celýho tripu byl Ha Giang loop. Vietnam byl úplně jinej svět, ale Ha Giang byl ještě další level. Projíždět na motorce krásný odlehlý hory s políčky rýže a kukuřice v kontrastu s chudými vesnicemi, kde všichni choděj bosi a obdělávaj si pár metrů čtverečných svýho políčka je silnej zážitek. Jeli jsme v malý skupince travellerů (ne turistů) a přespávali jsme na místech, která by nás jinak ani nenapadlo navštívit. Ochutnali jsme zas něco nového, a poslední den jsme jedli v bistru, kam by se člověk skoro bál i vkročit. Jen jsme asi byli už na to vše zvyklí. Potkávali jsme cestou děti, který šli několik kilometrů do kopce ze školy, staré paní, které nesly tolik dříví, že ani přes tu kupu nebyly vidět, nebo nádrže na vodu, který ani nechápu jak si hodily na záda. Člověk si pak uvědomí, v jak odlišným světě žije a na chvíli se jeho problémy rozplynou a scvrknou v úplně nevýznamný maličkosti. Kéž by tohle vydrželo o trochu víc, nebo i změnilo pohled na ten uspěchanej svět tady v Evropě. Byl to neskutečnej zážitek se vším všudy. A to jsem nemluvil o tom, že jsme ani nevěděli, jestli nás vyzvedne bus na pochybný zastávce v Hanoji s hodinovým zpožděním a jestli týpek co opakoval DUFEK MONEY, MONEY MONEY MONEY nás vezme i cestou zpět. Je až fascinující co všechno v tom chaosu funguje."
   },
 };
 
