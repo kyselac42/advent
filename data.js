@@ -79,6 +79,26 @@ const customDays = {
     title: "Šestnáctý den",
     text: "Tak ještě zpět k tomu Vietnamu. Highlight celýho tripu byl Ha Giang loop. Vietnam byl úplně jinej svět, ale Ha Giang byl ještě další level. Projíždět na motorce krásný odlehlý hory s políčky rýže a kukuřice v kontrastu s chudými vesnicemi, kde všichni choděj bosi a obdělávaj si pár metrů čtverečných svýho políčka je silnej zážitek. Jeli jsme v malý skupince travellerů (ne turistů) a přespávali jsme na místech, která by nás jinak ani nenapadlo navštívit. Ochutnali jsme zas něco nového, a poslední den jsme jedli v bistru, kam by se člověk skoro bál i vkročit. Jen jsme asi byli už na to vše zvyklí. Potkávali jsme cestou děti, který šli několik kilometrů do kopce ze školy, staré paní, které nesly tolik dříví, že ani přes tu kupu nebyly vidět, nebo nádrže na vodu, který ani nechápu jak si hodily na záda. Člověk si pak uvědomí, v jak odlišným světě žije a na chvíli se jeho problémy rozplynou a scvrknou v úplně nevýznamný maličkosti. Kéž by tohle vydrželo o trochu víc, nebo i změnilo pohled na ten uspěchanej svět tady v Evropě. Byl to neskutečnej zážitek se vším všudy. A to jsem nemluvil o tom, že jsme ani nevěděli, jestli nás vyzvedne bus na pochybný zastávce v Hanoji s hodinovým zpožděním a jestli týpek co opakoval DUFEK MONEY, MONEY MONEY MONEY nás vezme i cestou zpět. Je až fascinující co všechno v tom chaosu funguje."
   },
+  17: {
+    image: "img/17.jpg",
+    title: "Sedmnáctý den",
+    text: "Zjistil jsem, že fotky, na kterých jsme spolu, nebo fotky, kde jsi aspoň ty mám skoro jenom z výletů a dovolených. Takže další vzpomínka opět o výletu. Tentokrát to bylo ale napůl pracovní. Stihli jsme si ale udělat výlety po okolí. Do Bergama, který bylo krásný, k jezerům Como a Garda, u kterých jsme byli asi v ne moc zajímavých městečkách a do Verony, která byla zase parádní. Se snídaní v pekárně a takovouhle pizzoškou k obědu."
+  },
+  18: {
+    image: "img/18.jpg",
+    title: "Osmnáctý den",
+    text: "Čokoládička se roztekla :("
+  },
+  19: {
+    image: "img/19.jpg",
+    title: "Devatenáctý den",
+    text: "Čokoládička se roztekla :("
+  },
+  20: {
+    image: "img/20.jpg",
+    title: "Čtvrtá adventní neděle",
+    text: "Čokoládička se roztekla :("
+  },
 };
 
 
