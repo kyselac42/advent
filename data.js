@@ -87,12 +87,12 @@ const customDays = {
   18: {
     image: "img/18.jpg",
     title: "Osmnáctý den",
-    text: "Čokoládička se roztekla :("
+    text: "Další dovča s Dvorákama. Tentokrát na celý týden. Přes den nějaké ty výlety a večery propařený při Bangu. Grilování, pinpongový turnaj a humor klasicky občas až moc lowkey. Měli jsme parádní počasí, takže byla i koupačka s paddleboardem. Musím říct, že ta chata ale má něco do sebe. Není to to naše klasický cestování a objevování, ale dost si takhle odpočinu. Bylo to letos moc fajn."
   },
   19: {
     image: "img/19.jpg",
     title: "Devatenáctý den",
-    text: "Čokoládička se roztekla :("
+    text: "Opět spolu na svatbě. Byla to naše čtvrtá, kde jsme byli spolu a letos jsme stihli dvě. Zase jsme připravovali program, ale povedlo se nám to. Ty svatební dny vždycky tak utečou."
   },
   20: {
     image: "img/20.jpg",
