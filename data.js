@@ -92,7 +92,7 @@ const customDays = {
   19: {
     image: "img/19.jpg",
     title: "Devatenáctý den",
-    text: "Opět spolu na svatbě. Byla to naše čtvrtá, kde jsme byli spolu a letos jsme stihli dvě. Zase jsme připravovali program, ale povedlo se nám to. Ty svatební dny vždycky tak utečou."
+    text: "Opět spolu na svatbě. Byla to naše čtvrtá, kde jsme byli spolu a letos jsme dokonce stihli hned dvě po sobě. Připravovali jsme i program, jako tenkrát na bráchový, ale povedlo se nám to. Vždycky mi přijde škoda, jak ty svatební dny tak utečou. Byl to ale moc hezký den."
   },
   20: {
     image: "img/20.jpg",
