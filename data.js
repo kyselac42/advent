@@ -97,7 +97,7 @@ const customDays = {
   20: {
     image: "img/20.jpg",
     title: "Čtvrtá adventní neděle",
-    text: "Čokoládička se roztekla :("
+    text: "A tady jsme si byli převzít byt. Nevím, co to bylo za náhodu, nebo smůlu, ale když mi Borůvka volal, že se nám provrtali do bytu, celkem ve mně hrklo. Naštěstí se to ale rychle vyřešilo a my jsme do týdne už měli prohlídky a dokonce jsme i vybrali nájemce. Byl to celkem velkej krok ho koupit, ale tak nějak jsem si tím byl po celou dobu toho zařizování jistej a jsem rád, že jsme do toho šli."
   },
 };
 
