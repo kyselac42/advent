@@ -99,6 +99,26 @@ const customDays = {
     title: "Čtvrtá adventní neděle",
     text: "A tady jsme si byli převzít byt. Nevím, co to bylo za náhodu, nebo smůlu, ale když mi Borůvka volal, že se nám provrtali do bytu, celkem ve mně hrklo. Naštěstí se to ale rychle vyřešilo a my jsme do týdne už měli prohlídky a dokonce jsme i vybrali nájemce. Byl to celkem velkej krok ho koupit, ale tak nějak jsem si tím byl po celou dobu toho zařizování jistej a jsem rád, že jsme do toho šli."
   },
+  21: {
+    image: "img/21.jpg",
+    title: "Dvacátý první den",
+    text: "Dnešní čokoládička bude místo vzpomínky malé přáníčko, protože máš narozeninyy! A chci ti popřát všechno krásné v životě, hodně zdravíčka, mnohem více dnů s úsměvem, než těch bez něj, strávené s lidmi které máš ráda a ať tě ani já, ani Lesinka nezlobíme. Dnešní den si užij a uvidíme se večer :*"
+  },
+  22: {
+    image: "img/22.jpg",
+    title: "Dvacátý druhý den",
+    text: "Náš dlouho vysněý výlet. Dolomity."
+  },
+  23: {
+    image: "img/23.jpg",
+    title: "Dvacátý třetí den",
+    text: "Tohle je úplně první fotka, která má v sobě vzpomínku spojenou s tebou. "
+  },
+  24: {
+    image: "img/24.jpg",
+    title: "Štědrý den",
+    text: "A jsme u konce. "
+  },
 };
 
 
