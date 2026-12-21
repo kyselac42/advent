@@ -107,7 +107,7 @@ const customDays = {
   22: {
     image: "img/22.jpg",
     title: "Dvacátý druhý den",
-    text: "Náš dlouho vysněý výlet. Dolomity."
+    text: "Kde je čokoláda?"
   },
   23: {
     image: "img/23.jpg",
