@@ -107,7 +107,7 @@ const customDays = {
   22: {
     image: "img/22.jpg",
     title: "Dvacátý druhý den",
-    text: "Kde je čokoláda?"
+    text: "Naše zatím poslední dovča. Dolomity. Dlouho jsme o tom mluvili a každý rok odkládali, až jsme tak trochu spontánně vyrazili. Měli jsme slibnou předpověď a bylo fakt krásně. S tím je ale spojená kosa v noci a spaní v autě bylo náročnější než ve Slovinsku. Všude tam jsou tak boží místa a my jsme navštívili jen maličkou část. Seceda, Tre Cime, Cinque Torri. Každý den jsme chodili na poměrně náročný túry až toho Lesie měla plný zuby :D Je to ale náš parťák do hor!"
   },
   23: {
     image: "img/23.jpg",
