@@ -117,7 +117,7 @@ const customDays = {
   24: {
     image: "img/24.jpg",
     title: "Štědrý den",
-    text: "A jsme u konce. Letos ten advent nějak utekl... užij si "
+    text: "A jsme u konce. Letos ten advent nějak utekl... Jak se ti líbil adventní kalendář? Užij si Štědrý den a moc se na tebe těším až přijedeš za mnou :*"
   },
 };
 
