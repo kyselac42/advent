@@ -112,7 +112,7 @@ const customDays = {
   23: {
     image: "img/23.jpg",
     title: "Dvacátý třetí den",
-    text: "Tohle je úplně první fotka, která má v sobě vzpomínku spojenou s tebou. POřád se mi vybaví ty pocity, když jsme stáli na Ještědu nad tou mlhou a koukali na město, co prosvítá skrz. Naše randíčka v autě, na kolejích, ranní "čaj" a večerní procházka pro balíček do špatnýho Zboxu. Tenkrát v BB jsem netušil, jak se mi změní život. Když jsme pak prokecali noc do dvou do rána, říkal jsem si, jak si rozumíme a že chci s tebou trávit co nejvíc času, než mi odletíš do Athén. V tu dobu jsem ještě nevěděl, že za tebou poletím a že se budeš vracet za mnou. Jsem rád, že jsme na sebe počkali. Miluju tě <3"
+    text: "Tohle je úplně první fotka, která má v sobě vzpomínku spojenou s tebou. POřád se mi vybaví ty pocity, když jsme stáli na Ještědu nad tou mlhou a koukali na město, co prosvítá skrz. Naše randíčka v autě, na kolejích, ranní ČAJ a večerní procházka pro balíček do špatnýho Zboxu. Tenkrát v BB jsem netušil, jak se mi změní život. Když jsme pak prokecali noc do dvou do rána, říkal jsem si, jak si rozumíme a že chci s tebou trávit co nejvíc času, než mi odletíš do Athén. V tu dobu jsem ještě nevěděl, že za tebou poletím a že se budeš vracet za mnou. Jsem rád, že jsme na sebe počkali. Miluju tě <3"
   },
   24: {
     image: "img/24.jpg",
